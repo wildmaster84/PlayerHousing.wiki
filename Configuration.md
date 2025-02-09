@@ -18,5 +18,5 @@ worlds:
 ```
 
 ## Notes
-If the folder for the template is not found then it will just
-create a empty void world.
+If the folder for the template is not found then it will **NOT**
+create a world.
